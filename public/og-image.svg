@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#142937"/>
+      <stop offset="1" stop-color="#070d14"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#d5a968" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#d5a968" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="770" cy="290" r="300" fill="url(#glow)"/>
+  <circle cx="1040" cy="106" r="43" fill="#f4e7c8" opacity=".85"/>
+  <g fill="#fff8e9" opacity=".7">
+    <circle cx="115" cy="92" r="2"/><circle cx="430" cy="144" r="2"/><circle cx="870" cy="78" r="2"/>
+    <circle cx="1000" cy="250" r="2"/><circle cx="590" cy="68" r="1.7"/><circle cx="260" cy="205" r="1.6"/>
+  </g>
+  <path d="M900 530 766 393h78L723 287h69L690 177l-100 110h69L554 393h78L493 530z" fill="#174536"/>
+  <path d="M690 177v353" stroke="#a26b37" stroke-width="11" stroke-linecap="round"/>
+  <path d="M688 153 699 173l22 3-16 15 4 23-21-11-20 11 4-23-17-15 23-3z" fill="#eed397"/>
+  <g fill="#e8c98b">
+    <circle cx="685" cy="249" r="8"/><circle cx="748" cy="334" r="8"/><circle cx="618" cy="398" r="8"/>
+    <circle cx="700" cy="442" r="8"/><circle cx="752" cy="474" r="8"/>
+  </g>
+  <text x="112" y="246" fill="#d9bc86" font-family="Arial,sans-serif" font-size="18" letter-spacing="7">A LITTLE GIFT FOR YOU</text>
+  <text x="108" y="336" fill="#f7f2e8" font-family="Georgia,serif" font-size="72">CHRISTMAS</text>
+  <text x="108" y="421" fill="#f7f2e8" font-family="Georgia,serif" font-size="72">MAGIC</text>
+  <path d="M111 459h56" stroke="#d9bc86" stroke-width="2"/>
+  <text x="182" y="465" fill="#b9c6c8" font-family="Arial,sans-serif" font-size="20" letter-spacing="2">A GIFT OF HAPPINESS</text>
+</svg>
